@@ -1,7 +1,3 @@
-# Course Reviews
-
-## Settings
-
 There are settings for development, production, and staging.
 
 - [development.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/development.py)

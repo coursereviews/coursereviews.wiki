@@ -1,7 +1,3 @@
-# Course Reviews
-
-## Developer Setup
-
 This is a [Django](https://www.djangoproject.com/) project.
 
 ### Get set up
