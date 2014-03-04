@@ -4,9 +4,9 @@ Welcome to the Course Reviews core.
 
 ## Development
 
- - [Developer Setup](Developer-Setup.md)
- - [Settings](Settings.md)
- - [Style Guide](Style-Guide.md)
+ - [Developer Setup](Developer-Setup)
+ - [Settings](Settings)
+ - [Style Guide](Style-Guide)
 
 ## Core Team
 
