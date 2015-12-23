@@ -2,6 +2,15 @@ File: [fabfile.py](https://github.com/coursereviews/coursereviews/blob/master/fa
 
 Documentation: [fabfile.org](http://www.fabfile.org/)
 
+### Reset Database
+
+```sh
+$ fab reset_db
+```
+
+Drop the development database (`middcourses`) in the current running PostgreSQL instance.
+Create a new database called `middcourses` and run migrations on it.
+
 ### List Databases
 
 ```sh
