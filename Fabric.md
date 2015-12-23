@@ -1,5 +1,3 @@
-## Fabric
-
 File: [fabfile.py](https://github.com/coursereviews/coursereviews/blob/master/fabfile.py)
 
 Documentation: [fabfile.org](http://www.fabfile.org/)
