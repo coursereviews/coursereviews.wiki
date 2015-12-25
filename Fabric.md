@@ -2,6 +2,16 @@ File: [fabfile.py](https://github.com/coursereviews/coursereviews/blob/master/fa
 
 Documentation: [fabfile.org](http://www.fabfile.org/)
 
+### Deploy
+
+```sh
+$ fab deploy
+```
+
+Deploy to Heroku using Git, then check if migrations need to be run
+and run them if necessary. While migrations are run the app is put
+into [maintenance mode](https://devcenter.heroku.com/articles/maintenance-mode).
+
 ### Reset Database
 
 ```sh
