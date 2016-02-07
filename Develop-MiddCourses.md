@@ -1,0 +1,62 @@
+### You need
+
+* [PostgreSQL](http://postgresapp.com/): The PostgreSQL database engine. There are other ways to install PostgreSQL, but this is the easiest on OS X.
+
+* Python 2.7. Install with [homebrew][homebrew] on OS X.
+
+* Python [Virtualenv][virtualenv]. Separates Python environments and dependencies for different projects. I use [virtualenvwrapper][virtualenvwrapper] to manage my virtual environments.
+
+* [git][git]. Install with [homebrew][homebrew] on OS X.
+
+### Get the code
+
+Clone the repo:
+
+```sh
+$ git clone git@github.com:coursereviews/coursereviews.git
+```
+
+Initialize a [virtualenv][virtualenv]:
+
+```sh
+$ mkvirtualenv coursereviews
+```
+
+Virtualenv should prepend the name if the environment in your command prompt. If it's not there
+you can activate it with `workon coursereviews` and later deactivate it with `deactivate`.
+
+Once you're in your virtual environment, install the Python requirements:
+
+```sh
+$ pip install -r reqs/development.txt
+```
+
+### Set up the database
+
+Make sure PostgreSQL.app is running and create a development database:
+
+```sh
+$ fab reset_db
+```
+
+This will destroy the current development database if it exists and create a new one with the schema described in the [migrations][migrations].
+
+The other [Fabric][fabric] commands are documented [in the wiki][fabric wiki].
+
+### Start developing
+
+Start the development server:
+
+```sh
+$ python manage.py runserver
+```
+
+As you work on the project, you can see your changes locally in your web browser by navigating to **localhost:8000**.
+
+[homebrew]: http://brew.sh/ "Homebrew"
+[virtualenv]: https://virtualenv.readthedocs.org/en/latest/ "Virtualenv"
+[virtualenvwrapper]: https://virtualenvwrapper.readthedocs.org/en/latest/install.html#basic-installation "virtualenvwrapper"
+[git]: http://git-scm.com/ "Git"
+[migrations]: https://docs.djangoproject.com/en/1.9/topics/migrations/ "Django migrations"
+[fabric]: http://www.fabfile.org/ "Fabric"
+[fabric wiki]: https://github.com/coursereviews/coursereviews/wiki/Fabric "Course Reviews Fabric Wiki"
