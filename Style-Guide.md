@@ -3,6 +3,20 @@
 
 ~ [idomatic.js](https://github.com/rwaldron/idiomatic.js/)
 
+### Python
+
+Needs to pass the linter:
+
+```sh
+$ flake8
+```
+
+Differences from PEP8:
+
+ - Ignore E302 (expected 2 blank lines, found 1)
+ - Line length 100 characters
+
+
 ### CSS/LESS
 
  - Use classes for styling
