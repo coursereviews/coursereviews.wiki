@@ -8,6 +8,8 @@
 
 * [git][git]. Install with [homebrew][homebrew] on OS X.
 
+More information on package managers, Homebrew, and Python is [in the wiki](Package-Managers).
+
 ### Get the code
 
 Clone the repo:
