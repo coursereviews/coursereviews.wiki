@@ -4,7 +4,7 @@ Welcome to the Course Reviews core.
 
 ## Development
 
- - [Developer Setup](Developer-Setup)
+ - [Getting started](Develop-MiddCourses)
  - [Settings](Settings)
  - [Style Guide](Style-Guide)
 
