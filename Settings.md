@@ -1,16 +1,24 @@
-There are settings for development, production, and staging.
+Settings configure the Django app to run. See the [complete documentation](https://docs.djangoproject.com/en/1.9/topics/settings/) on Django settings. Other settings may be specific to 3rd party packages we use (like [Pipeline](http://django-pipeline.readthedocs.org/en/latest/configuration.html)).
 
-- [development.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/development.py)
-- [production.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/production.py)
-- [staging.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/staging.py)
+This document is about how we organize the settings for Course Reviews.
+
+## Multiple settings files
+
+We have different settings for running the app in different places. All the different settings files are stored in [coursereviews/settings](https://github.com/coursereviews/coursereviews/tree/8451a05ef6be331060a98c5e94d88a5a971154f6/coursereviews/settings).
+
+Multiple settings for multiple environments is a common practice. Some reasons for this are: connecting a different database when we develop than when the app is running online; not sending real emails when we develop; adding debugging tools to the app for development only.
+
+There are other files in *coursereviews/settings*, but the "top level" (meaning the ones that get used) are development, production, and testing:
+
+- [development.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/development.py):
+The settings used locally when you develop the app.
+- [production.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/production.py): The settings used in production, where the app is deployed and available to the public. These are special because they reference a lot of keys not stored in any file, but rather in the production environment. It is important those keys are never made public, since they give the app access to the database and other integrated accounts (email, analytics, error reporting, etc.).
+- [testing.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/testing.py): The bare settings required to get the app to run on the CI server. They are a cross between development and production.
 
 The [common.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/common.py)
-settings file is imported into each of the others.
+settings file is imported into each of the others. It contains the base of every settings file, with settings that are either common to all the environments, or are overridden in the environment specific file.
 
-### Staging
-
-Set `DJANGO_SETTINGS_MODULE` in [manage.py](https://github.com/coursereviews/coursereviews/blob/master/manage.py)
-to `coursereviews.settings.staging` to use staging settings in your development environment.
+The [pipeline.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/pipeline.py) and [storage.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/storage.py) files contain settings that configure specific 3rd party integrations. It's convenient to store them in their own files.
 
 ### Secrets
 
