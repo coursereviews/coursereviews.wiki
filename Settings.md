@@ -22,5 +22,14 @@ The [pipeline.py](https://github.com/coursereviews/coursereviews/blob/master/cou
 
 ### Secrets
 
-Don't store secret ids and keys in settings files.  If you have to put them
-somewhere to develop, don't commit them into version control.
+Don't store secret keys in settings files. It's a good practice to never put these in version control, whether the project is open source or not. Once it's in version control and pushed to the remote (here, GitHub), it's there forever.
+
+<h3 align="center">
+  <img src="https://media.giphy.com/media/zNXvBiNNcrjDW/giphy.gif">
+</h3>
+
+<p align="center"><i>Consequences</i></p>
+
+If you haven't pushed yet there are ways to [rewrite git history](https://help.github.com/articles/remove-sensitive-data/), but it's best to not commit them in the first place.
+
+Use different keys in development than the ones in production, or put them in the environment (`export KEY=VALUE`) and get them like we do in production (`os.environ.get('KEY', 'default value')`).
