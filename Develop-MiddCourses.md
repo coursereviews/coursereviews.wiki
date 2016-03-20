@@ -2,6 +2,8 @@
 
 * [PostgreSQL](http://postgresapp.com/): The PostgreSQL database engine. There are other ways to install PostgreSQL, but this is the easiest on OS X. Follow the [Postgres App instructions](http://postgresapp.com/documentation/cli-tools.html) to setup the `psql` command so you can use Postgres from the command line.
 
+On Windows install Postgres using the [graphical installer](http://www.postgresql.org/download/windows/) from EnterpriseDB.
+
 * Python 2.7. Install with [homebrew][homebrew] on OS X. See the [Python Guide](http://docs.python-guide.org/en/latest/starting/installation/) for more information.
 
 * Python [Virtualenv][virtualenv]. Separates Python environments and dependencies for different projects. I use [virtualenvwrapper][virtualenvwrapper] to manage my virtual environments.
