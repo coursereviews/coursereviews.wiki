@@ -14,6 +14,8 @@ More information on package managers, Homebrew, and Python is [in the wiki](Pack
 
 ### Get the code
 
+Note for core Course Reviews and MiddCourses contributors: You must enable [Two-Factor Authentication](https://help.github.com/articles/about-two-factor-authentication/) before being added to the [Course Reviews](https://github.com/coursereviews) and [MiddCourses](https://github.com/middcourses) organizations.
+
 Clone the repo:
 
 ```sh
