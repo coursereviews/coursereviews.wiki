@@ -24,12 +24,14 @@ More information on package managers, Homebrew, and Python is [in the wiki](Pack
 
 ### Get the code
 
-Note for core Course Reviews and MiddCourses contributors: You must enable [Two-Factor Authentication](https://help.github.com/articles/about-two-factor-authentication/) before being added to the [Course Reviews](https://github.com/coursereviews) and [MiddCourses](https://github.com/middcourses) organizations.
+**Core Course Reviews and MiddCourses contributors**: You must enable [Two-Factor Authentication][2FA] before being added to the [Course Reviews](https://github.com/coursereviews) and [MiddCourses](https://github.com/middcourses) organizations.
 
 Clone the repo:
 
+Read up on [cloning via HTTPS or SSH][GitHub HTTPS] and how to deal with [2FA][2FA] from the command line. GitHub recommends cloning with HTTPS.
+
 ```sh
-$ git clone git@github.com:coursereviews/coursereviews.git
+$ git clone https://github.com/coursereviews/coursereviews.git
 ```
 
 Initialize a [virtualenv][virtualenv]:
@@ -76,3 +78,5 @@ As you work on the project, you can see your changes locally in your web browser
 [migrations]: https://docs.djangoproject.com/en/1.9/topics/migrations/ "Django migrations"
 [fabric]: http://www.fabfile.org/ "Fabric"
 [fabric wiki]: https://github.com/coursereviews/coursereviews/wiki/Fabric "Course Reviews Fabric Wiki"
+[GitHub HTTPS]: https://help.github.com/articles/which-remote-url-should-i-use/#cloning-with-https-urls-recommended
+[2FA]: https://help.github.com/articles/about-two-factor-authentication/
