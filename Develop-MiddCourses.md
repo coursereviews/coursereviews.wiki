@@ -10,6 +10,16 @@ Note: See the [Windows](Windows) page for tooling specific to development on Win
 
 * [git][git]. Install with [homebrew][homebrew] on OS X.
 
+Make sure you're using the Python you installed with Homebrew (not the system Python):
+
+```
+$ which python
+/usr/local/bin/python
+
+$ which pip
+/usr/local/bin/pip
+```
+
 More information on package managers, Homebrew, and Python is [in the wiki](Package-Managers).
 
 ### Get the code
