@@ -1,3 +1,5 @@
+For resource-specific documentation and tutorials see the [Additional Resources](Additional-Resources).
+
 Note: See the [Windows](Windows) page for tooling specific to development on Windows.
 
 ### You need
