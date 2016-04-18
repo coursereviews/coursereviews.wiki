@@ -20,6 +20,14 @@ settings file is imported into each of the others. It contains the base of every
 
 The [pipeline.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/pipeline.py) and [storage.py](https://github.com/coursereviews/coursereviews/blob/master/coursereviews/settings/storage.py) files contain settings that configure specific 3rd party integrations. It's convenient to store them in their own files.
 
+### Local Settings
+
+Sometimes you need settings locally that you don't want to commit. This is particularly useful when using a [captured database](https://github.com/coursereviews/coursereviews/wiki/Fabric#capture-database) instead of the default `middcourses` database.
+
+To use a local database other than `middcourses`, create a file in [settings/](https://github.com/coursereviews/coursereviews/tree/master/coursereviews/settings) called *local.py* and insert a complete `DATABASES` setting like the one [here](https://github.com/coursereviews/coursereviews/blob/0e22c4f0e62de687838e9318382ec6322666f574/coursereviews/settings/development.py#L22-L31).
+
+The development settings will attempt to import and use the `DATABASES` setting in *local.py*.
+
 ### Secrets
 
 Don't store secret keys in settings files. It's a good practice to never put these in version control, whether the project is open source or not. Once it's in version control and pushed to the remote (here, GitHub), it's there forever.
